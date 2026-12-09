@@ -27,6 +27,7 @@
 | [0009-palindrome-number](https://github.com/akash-tester/leetcode-solution/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/akash-tester/leetcode-solution/tree/master/0029-divide-two-integers) |
 | [0231-power-of-two](https://github.com/akash-tester/leetcode-solution/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/akash-tester/leetcode-solution/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/akash-tester/leetcode-solution/tree/master/0263-ugly-number) |
 | [0412-fizz-buzz](https://github.com/akash-tester/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/akash-tester/leetcode-solution/tree/master/0415-add-strings) |
@@ -96,6 +97,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/akash-tester/leetcode-solution/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/akash-tester/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/akash-tester/leetcode-solution/tree/master/0415-add-strings) |
 | [1603-design-parking-system](https://github.com/akash-tester/leetcode-solution/tree/master/1603-design-parking-system) |
@@ -155,4 +157,8 @@
 | [1068-product-sales-analysis-i](https://github.com/akash-tester/leetcode-solution/tree/master/1068-product-sales-analysis-i) |
 | [1683-invalid-tweets](https://github.com/akash-tester/leetcode-solution/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/akash-tester/leetcode-solution/tree/master/1757-recyclable-and-low-fat-products) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/akash-tester/leetcode-solution/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
