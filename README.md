@@ -26,6 +26,7 @@
 | [0007-reverse-integer](https://github.com/akash-tester/leetcode-solution/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/akash-tester/leetcode-solution/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/akash-tester/leetcode-solution/tree/master/0029-divide-two-integers) |
+| [0412-fizz-buzz](https://github.com/akash-tester/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/akash-tester/leetcode-solution/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/akash-tester/leetcode-solution/tree/master/0509-fibonacci-number) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/akash-tester/leetcode-solution/tree/master/1232-check-if-it-is-a-straight-line) |
@@ -46,6 +47,7 @@
 | [0125-valid-palindrome](https://github.com/akash-tester/leetcode-solution/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/akash-tester/leetcode-solution/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/akash-tester/leetcode-solution/tree/master/0344-reverse-string) |
+| [0412-fizz-buzz](https://github.com/akash-tester/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/akash-tester/leetcode-solution/tree/master/0415-add-strings) |
 | [0500-keyboard-row](https://github.com/akash-tester/leetcode-solution/tree/master/0500-keyboard-row) |
 | [0520-detect-capital](https://github.com/akash-tester/leetcode-solution/tree/master/0520-detect-capital) |
@@ -92,6 +94,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/akash-tester/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/akash-tester/leetcode-solution/tree/master/0415-add-strings) |
 | [1603-design-parking-system](https://github.com/akash-tester/leetcode-solution/tree/master/1603-design-parking-system) |
 ## Counting
