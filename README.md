@@ -26,6 +26,7 @@
 | [0007-reverse-integer](https://github.com/akash-tester/leetcode-solution/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/akash-tester/leetcode-solution/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/akash-tester/leetcode-solution/tree/master/0029-divide-two-integers) |
+| [0231-power-of-two](https://github.com/akash-tester/leetcode-solution/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/akash-tester/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/akash-tester/leetcode-solution/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/akash-tester/leetcode-solution/tree/master/0509-fibonacci-number) |
@@ -105,6 +106,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/akash-tester/leetcode-solution/tree/master/0029-divide-two-integers) |
+| [0231-power-of-two](https://github.com/akash-tester/leetcode-solution/tree/master/0231-power-of-two) |
 ## Stack
 |  |
 | ------- |
@@ -130,6 +132,7 @@
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/akash-tester/leetcode-solution/tree/master/0010-regular-expression-matching) |
+| [0231-power-of-two](https://github.com/akash-tester/leetcode-solution/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/akash-tester/leetcode-solution/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
